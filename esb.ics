@@ -49,6 +49,16 @@ TRANSP:TRANSPARENT
 URL:https://www.esbnyc.com/about/tower-lights/calendar/202612
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ESB: Blue And White Stripes With A Flickering Candle In The Mast
+DTSTART;VALUE=DATE:20261205
+SEQUENCE:0
+CLASS:PUBLIC
+DESCRIPTION:In Celebration of Hanukkah
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.esbnyc.com/about/tower-lights/calendar/202612
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ESB: Teal
 DTSTART;VALUE=DATE:20261205
 SEQUENCE:0
