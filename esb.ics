@@ -49,21 +49,21 @@ TRANSP:TRANSPARENT
 URL:https://www.esbnyc.com/about/tower-lights/calendar/202612
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ESB: Blue And White Stripes With A Flickering Candle In The Mast
+SUMMARY:ESB: Teal
 DTSTART;VALUE=DATE:20261205
 SEQUENCE:0
 CLASS:PUBLIC
-DESCRIPTION:In Celebration of Hanukkah
+DESCRIPTION:In Celebration of the New York Sirens’ Home Opener
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.esbnyc.com/about/tower-lights/calendar/202612
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ESB: Blue And White Stripes With A Flickering Candle In The Mast
+SUMMARY:ESB: Signature White
 DTSTART;VALUE=DATE:20261206
 SEQUENCE:0
 CLASS:PUBLIC
-DESCRIPTION:In Celebration of Hanukkah
+DESCRIPTION:
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.esbnyc.com/about/tower-lights/calendar/202612
@@ -74,6 +74,17 @@ DTSTART;VALUE=DATE:20261207
 SEQUENCE:0
 CLASS:PUBLIC
 DESCRIPTION:In Celebration of Hanukkah
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.esbnyc.com/about/tower-lights/calendar/202612
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ESB: Red And White With A Christmas Tree Rotating In The Mast
+DTSTART;VALUE=DATE:20261207
+SEQUENCE:0
+CLASS:PUBLIC
+DESCRIPTION:In Celebration of the release of EJAE’s New Holiday Single i
+ n Partnership with Musicians on Call
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.esbnyc.com/about/tower-lights/calendar/202612
